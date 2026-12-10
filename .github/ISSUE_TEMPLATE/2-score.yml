@@ -1,0 +1,63 @@
+name: Add or fix a model's score
+description: A score a frontier model reported or was measured at, with its source.
+title: "Score: "
+labels: ["score"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Every score on the list links to where it was published. Scores are taken as the source states them: no rounding, no conversion.
+        Prefer a pull request? Add a row to `data/scores/<model id>.json` as [CONTRIBUTING.md](https://github.com/FrontierMiningLab/awesome-ai-benchmarks/blob/main/CONTRIBUTING.md) describes.
+  - type: input
+    id: model
+    attributes:
+      label: Model
+      description: Its full name and version.
+    validations:
+      required: true
+  - type: input
+    id: benchmark
+    attributes:
+      label: Benchmark
+      description: As the source names it, with its version or split.
+    validations:
+      required: true
+  - type: input
+    id: score
+    attributes:
+      label: Score
+      description: The number, and its unit if it is not a percentage (Elo, points, dollars).
+    validations:
+      required: true
+  - type: input
+    id: setting
+    attributes:
+      label: Setting
+      description: The metric and how it was run, as the source says (pass@1, effort level, tools, attempts).
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: The page, model card, paper or leaderboard that states the number.
+      placeholder: https://
+    validations:
+      required: true
+  - type: dropdown
+    id: by
+    attributes:
+      label: Who measured it
+      options:
+        - The model's own lab
+        - An independent leaderboard or evaluator
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: Published
+      description: The day the source published it (YYYY-MM-DD).
+  - type: textarea
+    id: note
+    attributes:
+      label: Anything else
+      description: If this corrects a score already listed, say which and why.

@@ -1,0 +1,25 @@
+name: Fix an entry
+description: Something on the list is wrong, out of date, or a link is broken.
+title: "Fix: "
+labels: ["fix"]
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: Entry
+      description: The benchmark, model or score to fix.
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong
+      description: What the list says, and what it should say.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: Where the right value is stated.
+      placeholder: https://

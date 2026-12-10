@@ -1,0 +1,116 @@
+name: Add a benchmark
+description: Suggest a benchmark the list is missing.
+title: "Add: "
+labels: ["new benchmark"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for adding to the map. Fill in what you know; a maintainer or a later contributor can fill the rest.
+        Prefer a pull request? Add an entry to `data/benchmarks/<domain>.json` as [CONTRIBUTING.md](https://github.com/FrontierMiningLab/awesome-ai-benchmarks/blob/main/CONTRIBUTING.md) describes.
+  - type: input
+    id: name
+    attributes:
+      label: Name
+      description: As its authors write it.
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Main link
+      description: The paper, site or repository that describes it.
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: other-links
+    attributes:
+      label: Other links
+      description: Paper, site, code and data, one per line, if not the main link.
+  - type: dropdown
+    id: domain
+    attributes:
+      label: Domain
+      description: "If two fit, a benchmark set in one field of work goes in that field, even an agent one. The full rule: https://github.com/FrontierMiningLab/awesome-ai-benchmarks/blob/main/CONTRIBUTING.md#which-domain"
+      options:
+        - Knowledge Work & Enterprise (professional)
+        - Law (law)
+        - Finance & Accounting (finance)
+        - Medicine & Health (medicine)
+        - Science & Engineering (science)
+        - Software Engineering (coding)
+        - Cybersecurity (security)
+        - Computer Use & Terminal (computer-use)
+        - Web Browsing & Deep Research (web)
+        - Tool Use & MCP (tool-use)
+        - Long-horizon & AI R&D (autonomy)
+        - General Agents (general-agents)
+        - Games & Simulations (games)
+        - Knowledge & Reasoning (reasoning)
+        - Math (math)
+        - Factuality & Hallucination (factuality)
+        - Long Context & Memory (long-context)
+        - Multimodal (multimodal)
+        - Multilingual (multilingual)
+        - Instruction Following & Chat (instruction-chat)
+        - Writing & Creativity (writing)
+        - Safety & Alignment (safety)
+        - Robot Manipulation & Control (robotics)
+        - Embodied & Spatial Reasoning (embodied)
+        - World Models & Physical Video (world-models)
+        - Autonomous Driving (driving)
+        - Indexes & Leaderboards (leaderboards)
+        - Not sure / a new domain
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What it tests
+      description: One or two sentences, in plain words.
+    validations:
+      required: true
+  - type: input
+    id: org
+    attributes:
+      label: Made by
+      description: The organisations behind it.
+  - type: dropdown
+    id: maker
+    attributes:
+      label: Kind of maker
+      options:
+        - Company
+        - AI lab
+        - Academia
+        - Nonprofit
+        - Community
+        - Not sure
+  - type: input
+    id: date
+    attributes:
+      label: Released
+      description: The day it was first public (YYYY-MM-DD), or the month (YYYY-MM).
+      placeholder: "2026-03-14"
+  - type: input
+    id: size
+    attributes:
+      label: Size
+      description: How many tasks, questions or environments.
+  - type: dropdown
+    id: access
+    attributes:
+      label: Can others run it?
+      options:
+        - Open (tasks and grader public)
+        - Partial (some public, some held out)
+        - Closed (results only)
+        - Not sure
+  - type: checkboxes
+    id: flags
+    attributes:
+      label: Also
+      options:
+        - label: It tests an agent acting over many steps (tools, a computer, the web).
+        - label: It is announced, not released yet.

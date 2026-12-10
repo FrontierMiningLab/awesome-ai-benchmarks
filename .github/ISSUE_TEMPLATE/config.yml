@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Browse the map by domain and by model
+    url: https://frontiermining.ai/bench/
+    about: The searchable view of this list, with every model's scores side by side.
+  - name: Just a name and a link? Comment on the pinned issue
+    url: https://github.com/FrontierMiningLab/awesome-ai-benchmarks/issues/1
+    about: The quickest way to tell us about a missing benchmark, no form needed.
