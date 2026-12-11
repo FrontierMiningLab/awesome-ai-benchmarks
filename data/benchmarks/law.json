@@ -1,5 +1,21 @@
 [
   {
+    "name": "Malpractice Bench",
+    "domain": "law",
+    "category": "Legal agents and practice",
+    "date": "2026-12-08",
+    "org": "Litil Labs",
+    "maker": "company",
+    "description": "Agents act as lawyers over email and phone with simulated clients, clerks and opposing counsel; each representation is judged served, fell short or malpractice.",
+    "size": "641 representations across 6 public cases",
+    "access": "partial",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://litil.ai/malpractice-bench-paper",
+    "site": "https://litil.ai/malpractice-bench"
+  },
+  {
     "name": "DAYJOB: Law",
     "domain": "law",
     "category": "Legal agents and practice",
