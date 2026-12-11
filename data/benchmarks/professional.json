@@ -15,6 +15,21 @@
     "site": "https://www.vals.ai/community/salesbench"
   },
   {
+    "name": "NeoSigma Enterprise Bench",
+    "domain": "professional",
+    "category": "Workplace and office agents",
+    "date": "2026-12-03",
+    "org": "NeoSigma",
+    "maker": "company",
+    "description": "Agents run multi-step business operations in a simulated company across email, chat and documents; a task passes only when every critical verifier passes.",
+    "size": "80 tasks",
+    "access": "closed",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "site": "https://neosigma.ai/blog/enterprise-bench"
+  },
+  {
     "name": "RevenueBench",
     "domain": "professional",
     "category": "Sales and marketing",
@@ -126,6 +141,23 @@
     "site": "https://coworkerbench.mercor.com/",
     "code": "https://github.com/Mercor-Intelligence/coworker-bench",
     "data": "https://huggingface.co/datasets/mercor/coworker-bench"
+  },
+  {
+    "name": "AutosheetBench",
+    "domain": "professional",
+    "category": "Documents, spreadsheets and data",
+    "date": "2026-11-23",
+    "org": "Autosheet",
+    "maker": "company",
+    "description": "Spreadsheet assistants carry out everyday Excel and Google Sheets requests end to end, including formulas, charts and pivots; each task is graded pass or fail.",
+    "size": "191 tasks",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "site": "https://autosheet.com/benchmark",
+    "code": "https://github.com/run-autosheet/AutosheetBench",
+    "data": "https://huggingface.co/datasets/autosheet/AutosheetBench"
   },
   {
     "name": "MKA (Multimodal Knowledge Agent)",

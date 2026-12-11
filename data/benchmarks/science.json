@@ -17,6 +17,21 @@
     "data": "https://huggingface.co/datasets/ScaleAI/AI4SCI-bench"
   },
   {
+    "name": "FrontierExperiment",
+    "domain": "science",
+    "category": "Scientific discovery",
+    "date": "2026-12-07",
+    "org": "Deep Principle",
+    "maker": "company",
+    "description": "Agents design experiments, write protocols and read raw data from unpublished lab records, failed runs included; a pass needs 8/10 and every critical check.",
+    "size": "100 lab records from ten labs",
+    "access": "closed",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "site": "https://blog.deepprinciple.com/introducing-frontierexperiment/"
+  },
+  {
     "name": "Newtonometry",
     "domain": "science",
     "category": "Scientific discovery",
@@ -217,6 +232,22 @@
     "site": "https://mbzuai-ai4bio.github.io/BioXArena-ProjectPage/",
     "code": "https://github.com/mbzuai-ai4bio/BioXArena",
     "data": "https://huggingface.co/datasets/mbzuai-ai4bio/BioXArena-Data-Public"
+  },
+  {
+    "name": "LEAPBench",
+    "domain": "science",
+    "category": "Scientific discovery",
+    "date": "2026-05-14",
+    "org": "Pareto",
+    "maker": "company",
+    "description": "LLMs steer 30-iteration experimental optimization loops; scored by best-so-far area under the curve against a Bayesian optimization baseline.",
+    "size": "55 tasks",
+    "access": "closed",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "paper": "https://arxiv.org/abs/2605.15341",
+    "site": "https://research.pareto.ai/leapbench"
   },
   {
     "name": "AssayBench",

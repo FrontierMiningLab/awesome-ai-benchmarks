@@ -1,5 +1,36 @@
 [
   {
+    "name": "ExploitBench PLUS",
+    "domain": "security",
+    "category": "Vulnerability reproduction and exploitation",
+    "date": "2026-12-09",
+    "org": "General Analysis; Carnegie Mellon University",
+    "maker": "company",
+    "description": "Agents turn V8 bugs into Chrome renderer exploits, each needing a separate V8 sandbox escape; a difficulty-weighted ladder scores how far each gets.",
+    "size": "52 tasks",
+    "access": "closed",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "site": "https://exploitbench.ai/plus/"
+  },
+  {
+    "name": "DeepCVE",
+    "domain": "security",
+    "category": "Secure code and patching",
+    "date": "2026-12-03",
+    "org": "General Analysis",
+    "maker": "company",
+    "description": "Agents patch real, previously undisclosed vulnerabilities; deterministic tests check that the fix closes the hole without breaking legitimate behavior.",
+    "size": "110 tasks (60 public)",
+    "access": "partial",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "site": "https://deepcve.generalanalysis.com/",
+    "data": "https://huggingface.co/datasets/GeneralAnalysis/deepcve-public"
+  },
+  {
     "name": "Sec-ACE",
     "domain": "security",
     "category": "Multi-task suites",
