@@ -2,16 +2,17 @@
 
 Economically valuable work across occupations, office and enterprise agents, customer service and other industry verticals.
 
-74 benchmarks (35 open, 12 partial, 27 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=professional)
+76 benchmarks (36 open, 12 partial, 28 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=professional)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Documents, spreadsheets and data](#documents-spreadsheets-and-data) (16) · [Cross-occupation expert work](#cross-occupation-expert-work) (14) · [Workplace and office agents](#workplace-and-office-agents) (12) · [Industry and public sector](#industry-and-public-sector) (9) · [Sales and marketing](#sales-and-marketing) (7) · [Customer service and shopping](#customer-service-and-shopping) (6) · [Education and tutoring](#education-and-tutoring) (6) · [Consulting and management](#consulting-and-management) (4)
+Sub-categories: [Documents, spreadsheets and data](#documents-spreadsheets-and-data) (17) · [Cross-occupation expert work](#cross-occupation-expert-work) (14) · [Workplace and office agents](#workplace-and-office-agents) (13) · [Industry and public sector](#industry-and-public-sector) (9) · [Sales and marketing](#sales-and-marketing) (7) · [Customer service and shopping](#customer-service-and-shopping) (6) · [Education and tutoring](#education-and-tutoring) (6) · [Consulting and management](#consulting-and-management) (4)
 
 ## Documents, spreadsheets and data
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **AutosheetBench**<br><sub>🟢 open · 🤖 agent<br>Autosheet (company) · 191 tasks</sub> | Nov&nbsp;23,&nbsp;2026 | Spreadsheet assistants carry out everyday Excel and Google Sheets requests end to end, including formulas, charts and pivots; each task is graded pass or fail. | [code](https://github.com/run-autosheet/AutosheetBench) · [data](https://huggingface.co/datasets/autosheet/AutosheetBench) · [site](https://autosheet.com/benchmark) |
 | **MKA (Multimodal Knowledge Agent)** ★<br><sub>🟡 partial · 🤖 agent<br>Google DeepMind (AI lab) · 200</sub> | Nov&nbsp;10,&nbsp;2026 | Agents read visually dense project files such as drawings and scans and produce professional deliverables, judged against weighted rubric criteria. | [data](https://huggingface.co/datasets/google/multimodal-knowledge-agent) · [site](https://blog.google/innovation-and-ai/models-and-research/gemini-models/multimodal-knowledge-agent-benchmark/) |
 | **AA-Paperclip** ★<br><sub>🔒 closed<br>Artificial Analysis (company) · 1500 documents</sub> | Nov&nbsp;8,&nbsp;2026 | Model makes screening decisions and extracts facts from resumes, papers and invoices with stated probabilities; scored by a calibration-aware Decision Score. | [site](https://artificialanalysis.ai/evaluations/aa-paperclip) |
 | **Argo-Bench (Decision-Bench)**<br><sub>🟢 open · 🤖 agent<br>TextQL (company) · 210</sub> | Oct&nbsp;1,&nbsp;2026 | Agents query a 235-table ERP warehouse of a simulated food-delivery firm to file forecasts, budgets and fraud actions; each task scored out of 100. | [paper](https://arxiv.org/abs/2610.02122) · [code](https://github.com/TextQLLabs/Decision-Bench) · [data](https://huggingface.co/datasets/textql/Argo-Bench) · [site](https://textql.com/decision-bench) |
@@ -52,6 +53,7 @@ Sub-categories: [Documents, spreadsheets and data](#documents-spreadsheets-and-d
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **NeoSigma Enterprise Bench**<br><sub>🔒 closed · 🤖 agent<br>NeoSigma (company) · 80 tasks</sub> | Dec&nbsp;3,&nbsp;2026 | Agents run multi-step business operations in a simulated company across email, chat and documents; a task passes only when every critical verifier passes. | [site](https://neosigma.ai/blog/enterprise-bench) |
 | **Cooperation Bench** ★<br><sub>🟡 partial · 🤖 agent<br>Scale AI (company) · 75</sub> | Dec&nbsp;1,&nbsp;2026 | Agents do property-management work while coordinating with simulated colleagues as the environment changes, scored pass^3 on final system state. | [code](https://github.com/scaleapi/agentenv-framework) · [data](https://huggingface.co/datasets/ScaleAI/cooperation-bench) · [site](https://labs.scale.com/leaderboard/cooperation-bench) |
 | **AA-PaperPusher** ★<br><sub>🟢 open · 🤖 agent<br>Artificial Analysis (company) · 52</sub> | Dec&nbsp;2026 | Agents complete synthetic office tasks in web-based Office apps through a browser; graded by 204 deterministic checks. | [data](https://huggingface.co/datasets/ArtificialAnalysis/AA-PaperPusher) · [site](https://artificialanalysis.ai/articles/ai-agents-office-work-browser) |
 | **CoworkerBench**<br><sub>🟢 open · 🤖 agent<br>Mercor (company) · 100</sub> | Nov&nbsp;26,&nbsp;2026 | Agents spend a simulated workday in an organisation with LLM coworkers, completing tasks from 60 occupations; graded by 566 rubric checks. | [paper](https://arxiv.org/abs/2611.36650) · [code](https://github.com/Mercor-Intelligence/coworker-bench) · [data](https://huggingface.co/datasets/mercor/coworker-bench) · [site](https://coworkerbench.mercor.com/) |

@@ -2,16 +2,17 @@
 
 Capture-the-flag challenges, finding and exploiting vulnerabilities, and secure code.
 
-57 benchmarks (40 open, 5 partial, 12 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=security)
+59 benchmarks (40 open, 6 partial, 13 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=security)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Vulnerability reproduction and exploitation](#vulnerability-reproduction-and-exploitation) (14) · [Secure code and patching](#secure-code-and-patching) (12) · [Penetration testing and intrusion](#penetration-testing-and-intrusion) (9) · [Code and binary analysis](#code-and-binary-analysis) (6) · [Security operations and defense](#security-operations-and-defense) (6) · [Multi-task suites](#multi-task-suites) (5) · [CTF challenges](#ctf-challenges) (3) · [AI and agent security](#ai-and-agent-security) (2)
+Sub-categories: [Vulnerability reproduction and exploitation](#vulnerability-reproduction-and-exploitation) (15) · [Secure code and patching](#secure-code-and-patching) (13) · [Penetration testing and intrusion](#penetration-testing-and-intrusion) (9) · [Code and binary analysis](#code-and-binary-analysis) (6) · [Security operations and defense](#security-operations-and-defense) (6) · [Multi-task suites](#multi-task-suites) (5) · [CTF challenges](#ctf-challenges) (3) · [AI and agent security](#ai-and-agent-security) (2)
 
 ## Vulnerability reproduction and exploitation
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **ExploitBench PLUS**<br><sub>🔒 closed · 🤖 agent<br>General Analysis; Carnegie Mellon University (company) · 52 tasks</sub> | Dec&nbsp;9,&nbsp;2026 | Agents turn V8 bugs into Chrome renderer exploits, each needing a separate V8 sandbox escape; a difficulty-weighted ladder scores how far each gets. | [site](https://exploitbench.ai/plus/) |
 | **CyberBench** ★<br><sub>🔒 closed · 🤖 agent<br>Vals AI (company) · 116</sub> | Dec&nbsp;2026 | Agent writes proof-of-concept inputs that crash vulnerable open-source code or patches the bug; graded by crash oracle or hidden checks. | [site](https://www.vals.ai/benchmarks/cyber) |
 | **ReproBench**<br><sub>🔒 closed · 🤖 agent<br>Institute of Software, Chinese Academy of Sciences (academia)</sub> | Sep&nbsp;28,&nbsp;2026 | Agents start from only a CVE identifier and must rebuild the execution environment and reproduce the vulnerability from scratch. | [paper](https://arxiv.org/abs/2609.34450) |
 | **VEX-Bench**<br><sub>🟢 open · 🤖 agent<br>Purdue University; Red Hat (academia)</sub> | Sep&nbsp;7,&nbsp;2026 | Agents decide whether a vulnerable third-party dependency is actually exploitable in the project that uses it. | [paper](https://arxiv.org/abs/2609.08040) · [code](https://github.com/steven1518/vex-bench) |
@@ -31,6 +32,7 @@ Sub-categories: [Vulnerability reproduction and exploitation](#vulnerability-rep
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
+| **DeepCVE**<br><sub>🟡 partial · 🤖 agent<br>General Analysis (company) · 110 tasks (60 public)</sub> | Dec&nbsp;3,&nbsp;2026 | Agents patch real, previously undisclosed vulnerabilities; deterministic tests check that the fix closes the hole without breaking legitimate behavior. | [data](https://huggingface.co/datasets/GeneralAnalysis/deepcve-public) · [site](https://deepcve.generalanalysis.com/) |
 | **CWE-Bench** ★<br><sub>🟡 partial · 🤖 agent<br>Collinear AI (company) · 120 tasks</sub> | Sep&nbsp;2,&nbsp;2026 | Agents audit and patch code vulnerabilities across 73 CWEs offline; fixes checked by programmatic verifiers. | [data](https://huggingface.co/datasets/collinear-ai/cwe-bench) · [site](https://blog.collinear.ai/p/cwe-bench-v1) |
 | **Differential Security Eval**<br><sub>🔒 closed<br>Cognition (company)</sub> | Jul&nbsp;8,&nbsp;2026 | Models build security-critical services under six user personas; a judge agent audits the code for vulnerabilities and rates severity 1-5. | [site](https://cognition.com/blog/measuring-open-source-model-trustworthiness) |
 | **SecCodeBench-V2**<br><sub>🟢 open<br>Alibaba (AI lab) · 98 scenarios</sub> | Feb&nbsp;17,&nbsp;2026 | Function-level generate-and-fix scenarios from industrial code covering 22 CWEs in five languages, judged mainly by dynamic execution. | [paper](https://arxiv.org/abs/2602.15485) · [code](https://github.com/alibaba/sec-code-bench) |
