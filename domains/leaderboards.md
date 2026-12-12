@@ -49,7 +49,7 @@ Sub-categories: [Domain-specific indexes](#domain-specific-indexes) (7) · [Lead
 |---|---|---|---|
 | **Artificial Analysis Progress Index** ★<br><sub>🟡 partial<br>Artificial Analysis (company)</sub> | Oct&nbsp;27,&nbsp;2026 | Places language models since 2022 on one capability scale by fitting item response theory to all current and retired AA benchmark results. | [site](https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5) |
 | **CAIS AI Dashboard**<br><sub>🟡 partial<br>Center for AI Safety (nonprofit)</sub> | Nov&nbsp;2025 | Tracks frontier models on text and vision capability indexes, a risk index and automation measures such as the Remote Labor Index. | [code](https://github.com/centerforaisafety/simple-evals) · [site](https://dashboard.safe.ai/) |
-| **Epoch Capabilities Index (ECI)** ★<br><sub>🟡 partial<br>Epoch AI (nonprofit)</sub> | Oct&nbsp;27,&nbsp;2025 | Combines scores from dozens of benchmarks with an item-response model into one capability scale comparable across models and time. | [site](https://epoch.ai/eci) |
+| **Epoch Capabilities Index (ECI)** ★<br><sub>🟡 partial<br>Epoch AI (nonprofit)</sub> | Oct&nbsp;27,&nbsp;2025 | Combines scores from dozens of benchmarks with an item-response model into one capability scale comparable across models and time. | [code](https://github.com/epoch-research/eci-public) · [site](https://epoch.ai/eci) |
 | **Artificial Analysis Intelligence Index** ★<br><sub>🟡 partial<br>Artificial Analysis (company)</sub> | Jan&nbsp;2024 | Composite score from independently run reasoning, knowledge, math, coding and agentic benchmarks, reported alongside price, speed and latency. | [site](https://artificialanalysis.ai/) |
 
 ## Human preference arenas
