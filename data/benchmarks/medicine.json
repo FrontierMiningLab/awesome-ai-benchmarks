@@ -1,5 +1,20 @@
 [
   {
+    "name": "Frontier EHR: ehr-1",
+    "domain": "medicine",
+    "category": "Clinical workflow agents",
+    "date": "2026-12-01",
+    "org": "Frontier EHR",
+    "maker": "company",
+    "description": "Agents manage simulated general surgery patients over simulated time, ordering, reviewing results and coordinating care as conditions change; graded by deterministic rubrics.",
+    "size": "98 variants of 30 scenarios",
+    "access": "closed",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "site": "https://frontierehr.com/research/ehr-1/"
+  },
+  {
     "name": "TeleMedBench",
     "domain": "medicine",
     "category": "Consultations and health chat",
@@ -103,6 +118,21 @@
     "site": "https://surgehq.ai/benchmarks/dayjob-healthcare",
     "code": "https://github.com/surge-ai/dayjob",
     "data": "https://huggingface.co/datasets/surgeai/DAYJOB-healthcare"
+  },
+  {
+    "name": "MedTerm-90",
+    "domain": "medicine",
+    "category": "Records and administration",
+    "date": "2026-09-10",
+    "org": "Appen",
+    "maker": "company",
+    "description": "Speech-to-text systems transcribe real physician dictations across 14 specialties; scored by recall of clinician-validated clinical terms rather than word error rate.",
+    "size": "1,413 dictations (90.5 hours)",
+    "access": "closed",
+    "status": "released",
+    "featured": false,
+    "agentic": false,
+    "site": "https://www.appen.com/research/medterm-90-medical-speech-to-text-benchmark"
   },
   {
     "name": "MDeID",
