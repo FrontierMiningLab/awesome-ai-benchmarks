@@ -137,7 +137,7 @@ We know the month these were released, not the day. The day is usually on the fi
 | **Artificial Analysis Intelligence Index**<br><sub>Artificial Analysis</sub> | [Indexes & Leaderboards](domains/leaderboards.md) | Jan&nbsp;2024 | [site](https://artificialanalysis.ai/) | the day: `YYYY-MM-DD` |
 | **BEHAVIOR-1K**<br><sub>Stanford University</sub> | [Robot Manipulation & Control](domains/robotics.md) | Dec&nbsp;2022 | [paper](https://arxiv.org/abs/2403.09227) · [code](https://github.com/StanfordVL/BEHAVIOR-1K) · [site](https://behavior.stanford.edu/) | the day: `YYYY-MM-DD` |
 
-## A code or data link (76)
+## A code or data link (74)
 
 These are open or partly open, but we have no link to their code or tasks.
 
@@ -189,9 +189,7 @@ These are open or partly open, but we have no link to their code or tasks.
 | **FutureX-Pro**<br><sub>ByteDance Seed</sub> | [Knowledge & Reasoning](domains/reasoning.md) | Jan&nbsp;18,&nbsp;2026 | [paper](https://arxiv.org/abs/2601.12259) | `code` or `data` |
 | **IDRBench**<br><sub>Zhejiang University; National University of Singapore</sub> | [Web Browsing & Deep Research](domains/web.md) | Jan&nbsp;10,&nbsp;2026 | [paper](https://arxiv.org/abs/2601.06676) | `code` or `data` |
 | **DrivingGen**<br><sub>University of Toronto; CUHK MMLab</sub> | [World Models & Physical Video](domains/world-models.md) | Jan&nbsp;4,&nbsp;2026 | [paper](https://arxiv.org/abs/2601.01528) · [site](https://drivinggen-bench.github.io/) | `code` or `data` |
-| **WildAGTEval**<br><sub>Amazon; UIUC</sub> | [Tool Use & MCP](domains/tool-use.md) | Jan&nbsp;1,&nbsp;2026 | [paper](https://arxiv.org/abs/2601.00268) | `code` or `data` |
 | **SDE (Scientific Discovery Evaluation)**<br><sub>multi-institution</sub> | [Science & Engineering](domains/science.md) | Dec&nbsp;17,&nbsp;2025 | [paper](https://arxiv.org/abs/2512.15567) | `code` or `data` |
-| **NL2Repo-Bench**<br><sub>ByteDance Seed</sub> | [Software Engineering](domains/coding.md) | Dec&nbsp;14,&nbsp;2025 | [paper](https://arxiv.org/abs/2512.12730) | `code` or `data` |
 | **FACTS Benchmark Suite**<br><sub>Google DeepMind; Kaggle</sub> | [Factuality & Hallucination](domains/factuality.md) | Dec&nbsp;11,&nbsp;2025 | [paper](https://arxiv.org/abs/2512.10791) · [site](https://www.kaggle.com/benchmarks/google/facts) | `code` or `data` |
 | **EnterpriseBench**<br><sub>Fujitsu Research</sub> | [Knowledge Work & Enterprise](domains/professional.md) | Oct&nbsp;31,&nbsp;2025 | [paper](https://arxiv.org/abs/2510.27287) | `code` or `data` |
 | **Remote Labor Index**<br><sub>Scale AI; Center for AI Safety</sub> | [Knowledge Work & Enterprise](domains/professional.md) | Oct&nbsp;30,&nbsp;2025 | [paper](https://arxiv.org/abs/2510.26787) · [site](https://scale.com/leaderboard/rli) | `code` or `data` |
