@@ -89,7 +89,9 @@
     "featured": false,
     "agentic": false,
     "paper": "https://arxiv.org/abs/2510.17801",
-    "site": "https://robo-bench.github.io/"
+    "site": "https://robo-bench.github.io/",
+    "code": "https://github.com/yulin-luo/RoboBench",
+    "data": "https://huggingface.co/datasets/LeoFan01/RoboBench"
   },
   {
     "name": "Blueprint-Bench",
@@ -251,7 +253,9 @@
     "featured": false,
     "agentic": false,
     "paper": "https://arxiv.org/abs/2505.17012",
-    "site": "https://haoningwu3639.github.io/SpatialScore/"
+    "site": "https://haoningwu3639.github.io/SpatialScore/",
+    "code": "https://github.com/haoningwu3639/SpatialScore",
+    "data": "https://huggingface.co/datasets/haoningwu/SpatialScore"
   },
   {
     "name": "Point-Bench (PointArena)",
@@ -266,7 +270,9 @@
     "featured": true,
     "agentic": false,
     "paper": "https://arxiv.org/abs/2505.09990",
-    "site": "https://pointarena.github.io/"
+    "site": "https://pointarena.github.io/",
+    "code": "https://github.com/pointarena/pointarena",
+    "data": "https://huggingface.co/datasets/PointArena/pointarena-data"
   },
   {
     "name": "SITE",

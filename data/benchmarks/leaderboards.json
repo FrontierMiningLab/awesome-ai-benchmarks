@@ -267,7 +267,8 @@
     "status": "released",
     "featured": true,
     "agentic": false,
-    "site": "https://epoch.ai/eci"
+    "site": "https://epoch.ai/eci",
+    "code": "https://github.com/epoch-research/eci-public"
   },
   {
     "name": "HAL (Holistic Agent Leaderboard)",

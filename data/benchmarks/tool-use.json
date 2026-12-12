@@ -12,7 +12,8 @@
     "status": "released",
     "featured": false,
     "agentic": true,
-    "site": "https://decagon.ai/blog/arcus-and-adherence-bench"
+    "site": "https://decagon.ai/blog/arcus-and-adherence-bench",
+    "code": "https://github.com/decagon-labs/adherence-bench"
   },
   {
     "name": "recall-eval",
@@ -60,6 +61,22 @@
     "site": "https://fireworks.ai/specialized-intelligence-index/benchmarks/customer-support/cresta-bench"
   },
   {
+    "name": "MTVA-Bench",
+    "domain": "tool-use",
+    "category": "Voice and contact centers",
+    "date": "2026-09-17",
+    "org": "Smallest AI",
+    "maker": "company",
+    "description": "LLMs run whole simulated customer-service phone calls in 10 languages with business rules and tools; a judge scores task completion, tool use, instructions and faithfulness.",
+    "size": "600 calls (100 agents, 29 industries)",
+    "access": "partial",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2609.20152",
+    "code": "https://github.com/smallest-inc/mtva-bench"
+  },
+  {
     "name": "MIVAS Bench",
     "domain": "tool-use",
     "category": "Voice and contact centers",
@@ -78,7 +95,7 @@
     "name": "AISE-Bench",
     "domain": "tool-use",
     "category": "Enterprise workflows and APIs",
-    "date": "2026-07",
+    "date": "2026-06-16",
     "org": "Zhipu AI (Z.ai); Tsinghua University",
     "maker": "ai-lab",
     "description": "Tool agents answer real AMiner academic queries by planning and executing multi-step knowledge-graph API calls; answers checked against verified references.",
@@ -640,7 +657,7 @@
     "name": "C3-Bench",
     "domain": "tool-use",
     "category": "Function calling",
-    "date": "2025-05",
+    "date": "2025-05-24",
     "org": "Tencent Hunyuan",
     "maker": "ai-lab",
     "description": "Tool-using agents face multi-turn multi-task scenarios probing tool relationships, environment feedback and earlier decisions; outputs checked against references.",

@@ -186,7 +186,8 @@
     "status": "released",
     "featured": false,
     "agentic": true,
-    "site": "https://openai.com/index/introducing-genebench-pro"
+    "site": "https://openai.com/index/introducing-genebench-pro",
+    "data": "https://huggingface.co/datasets/openai/genebench-pro-public-package"
   },
   {
     "name": "LifeSciBench",
@@ -1118,7 +1119,7 @@
     "name": "LAB-Bench",
     "domain": "science",
     "category": "Biology and life sciences",
-    "date": "2024-07",
+    "date": "2024-07-14",
     "org": "FutureHouse",
     "maker": "nonprofit",
     "description": "Practical biology research tasks: literature search, figure and table reading, database access, protocol troubleshooting, sequence manipulation and cloning scenarios.",
@@ -1135,7 +1136,7 @@
     "name": "SciCode",
     "domain": "science",
     "category": "Literature and research coding",
-    "date": "2024-07",
+    "date": "2024-07-18",
     "org": "University of Illinois Urbana-Champaign; multi-institution",
     "maker": "academia",
     "description": "Research coding problems from natural sciences split into subproblems; generated code must pass scientist-written test cases.",
@@ -1152,7 +1153,7 @@
     "name": "GPQA Diamond",
     "domain": "science",
     "category": "Cross-discipline QA and suites",
-    "date": "2023-11",
+    "date": "2023-11-20",
     "org": "New York University; Cohere; Anthropic",
     "maker": "academia",
     "description": "Highest-quality GPQA subset where experts agree and most non-experts fail; the split usually reported in model cards.",

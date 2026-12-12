@@ -140,7 +140,7 @@
     "name": "OpenWorldEngineer (OWE-Bench)",
     "domain": "autonomy",
     "category": "Long autonomous tasks",
-    "date": "2026-11",
+    "date": "2026-11-23",
     "org": "Mercor",
     "maker": "company",
     "description": "Agents complete long-horizon engineering projects in ML systems, CAD, aerospace and forecasting; outputs checked by deterministic verifiers.",
@@ -359,7 +359,7 @@
     "name": "EdgeBench",
     "domain": "autonomy",
     "category": "Exploration and continual learning",
-    "date": "2026-07",
+    "date": "2026-07-06",
     "org": "ByteDance Seed",
     "maker": "ai-lab",
     "description": "Agents iterate 12+ hours per task in executable environments with multi-level feedback; tracks improvement over interaction time, not one-shot scores.",
@@ -512,7 +512,8 @@
     "featured": false,
     "agentic": true,
     "paper": "https://arxiv.org/abs/2602.22480",
-    "site": "https://labs.scale.com/papers/vero"
+    "site": "https://labs.scale.com/papers/vero",
+    "code": "https://github.com/scaleapi/vero"
   },
   {
     "name": "AIRS-Bench",
@@ -779,7 +780,7 @@
     "name": "HCAST",
     "domain": "autonomy",
     "category": "Long autonomous tasks",
-    "date": "2025-03",
+    "date": "2025-03-21",
     "org": "METR",
     "maker": "nonprofit",
     "description": "Human-calibrated autonomy tasks in ML engineering, cybersecurity, software engineering and reasoning, each with expert completion times; agents scored on success.",
