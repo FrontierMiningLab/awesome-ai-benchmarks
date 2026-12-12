@@ -180,13 +180,14 @@ We know the month these were released, not the day. The day is usually on the fi
 | **MATH-500**<br><sub>OpenAI</sub> | [Math](domains/math.md) | May&nbsp;2023 | [paper](https://arxiv.org/abs/2305.20050) · [code](https://github.com/openai/prm800k) · [data](https://huggingface.co/datasets/HuggingFaceH4/MATH-500) | the day: `YYYY-MM-DD` |
 | **BEHAVIOR-1K**<br><sub>Stanford University</sub> | [Robot Manipulation & Control](domains/robotics.md) | Dec&nbsp;2022 | [paper](https://arxiv.org/abs/2403.09227) · [code](https://github.com/StanfordVL/BEHAVIOR-1K) · [site](https://behavior.stanford.edu/) | the day: `YYYY-MM-DD` |
 
-## A code or data link (97)
+## A code or data link (98)
 
 These are open or partly open, but we have no link to their code or tasks.
 
 | Benchmark | Domain | Released | Links we have | Needed |
 |---|---|---|---|---|
 | **Factory Enterprise Intelligence Index (FEII)**<br><sub>Factory</sub> | [Software Engineering](domains/coding.md) | Dec&nbsp;8,&nbsp;2026 | [site](https://factory.com/enterprise-intelligence-index) | `code` or `data` |
+| **Malpractice Bench**<br><sub>Litil Labs</sub> | [Law](domains/law.md) | Dec&nbsp;8,&nbsp;2026 | [paper](https://litil.ai/malpractice-bench-paper) · [site](https://litil.ai/malpractice-bench) | `code` or `data` |
 | **Finance Last Exam (FLE)**<br><sub>MiniMax</sub> | [Finance & Accounting](domains/finance.md) | Dec&nbsp;5,&nbsp;2026 | [paper](https://www.minimax.io/blog/finance-last-exam) · [site](https://financelastexam.ai/) | `code` or `data` |
 | **adherence-bench**<br><sub>Decagon</sub> | [Tool Use & MCP](domains/tool-use.md) | Dec&nbsp;3,&nbsp;2026 | [site](https://decagon.ai/blog/arcus-and-adherence-bench) | `code` or `data` |
 | **Artificial Analysis Safety Index**<br><sub>Artificial Analysis</sub> | [Indexes & Leaderboards](domains/leaderboards.md) | Dec&nbsp;1,&nbsp;2026 | [site](https://artificialanalysis.ai/methodology/safety-index) | `code` or `data` |

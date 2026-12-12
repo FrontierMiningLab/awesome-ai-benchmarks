@@ -2,17 +2,20 @@
 
 How long a task an agent finishes on its own, and machine-learning research and engineering.
 
-51 benchmarks (33 open, 11 partial, 7 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=autonomy)
+54 benchmarks (33 open, 13 partial, 8 closed). [All domains](../README.md#domains) · [Search and filter them on the site](https://frontiermining.ai/bench/?domain=autonomy)
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
-Sub-categories: [Open-ended AI research](#open-ended-ai-research) (16) · [Agents improving agents](#agents-improving-agents) (8) · [Paper replication](#paper-replication) (7) · [Running a business](#running-a-business) (6) · [Exploration and continual learning](#exploration-and-continual-learning) (5) · [Long autonomous tasks](#long-autonomous-tasks) (5) · [ML engineering](#ml-engineering) (4)
+Sub-categories: [Open-ended AI research](#open-ended-ai-research) (19) · [Agents improving agents](#agents-improving-agents) (8) · [Paper replication](#paper-replication) (7) · [Running a business](#running-a-business) (6) · [Exploration and continual learning](#exploration-and-continual-learning) (5) · [Long autonomous tasks](#long-autonomous-tasks) (5) · [ML engineering](#ml-engineering) (4)
 
 ## Open-ended AI research
 
 | Benchmark | Released | What it tests | Links |
 |---|---|---|---|
 | **FrontierRSI**<br><sub>🟡 partial · 🤖 agent<br>Abundant (company) · 27 tasks (8 public)</sub> | Dec&nbsp;9,&nbsp;2026 | Open-ended AI research tasks on real GPUs (pre-training, post-training, inference, kernels) scored on held-out loss, latency or throughput. | [code](https://github.com/abundant-ai/frontier-rsi) · [site](https://frontier-rsi.org) |
+| **AppliedResearch-bench**<br><sub>🔒 closed · 🤖 agent<br>Zavo (company) · 34 tasks in 8 families</sub> | Dec&nbsp;7,&nbsp;2026 | Agents get 12 hours, no network and no feedback to solve open research engineering problems from raw data; programs are graded on hidden instances. | [site](https://zavo.ai/appliedresearch-bench) |
+| **QualsBench**<br><sub>🟡 partial · 🤖 agent<br>Quadrillion; Kaggle (company) · 160 tasks</sub> | Dec&nbsp;3,&nbsp;2026 | Agents tackle computational research tasks from a brief and data with no starter code; submissions are scored on held-out data and ranked by Elo. | [data](https://www.kaggle.com/datasets/quadrillion-ai/qbench-suite-all-public) · [site](https://www.kaggle.com/benchmarks/quadrillion-ai/qualsbench) |
+| **FantasticML**<br><sub>🟡 partial · 🤖 agent<br>UC Berkeley (academia) · 48 tasks</sub> | Dec&nbsp;2,&nbsp;2026 | Agents work on 48 open ML research questions with competing methods already implemented; hidden verifiers score results against the human state of the art. | [paper](https://arxiv.org/abs/2612.03329) · [code](https://github.com/imbernoulli/fantastic-ml) · [site](https://fantastic-ml.com) |
 | **RSI Bench** ★<br><sub>🟡 partial · 🤖 agent<br>Scale AI (company) · 45</sub> | Dec&nbsp;2,&nbsp;2026 | Agents improve working baselines on LLM training-pipeline research tasks, scored by the share of the baseline-to-optimum gap closed on hidden tests. | [code](https://github.com/scaleapi/rsi-benchmark) · [site](https://labs.scale.com/leaderboard/rsi-bench) |
 | **SciΠvot**<br><sub>🟢 open<br>University of Maryland; Stanford University (academia) · 248 cases</sub> | Oct&nbsp;15,&nbsp;2026 | Cases from real research projects testing whether autonomous research agents make principal-investigator-level decisions at pivotal moments. | [paper](https://arxiv.org/abs/2610.21082) |
 | **Into the Unknown**<br><sub>🟢 open · 🤖 agent<br>Carnegie Mellon University; Los Alamos National Laboratory; Johns Hopkins University (academia) · 15 problems</sub> | Oct&nbsp;13,&nbsp;2026 | Agents write follow-up papers on unpublished research directions from national-lab scientists; graded against each scientist's required conditions. | [paper](https://arxiv.org/abs/2610.19159) · [code](https://github.com/prometheus-eval/into-the-unknown) · [data](https://huggingface.co/datasets/prometheus-eval/into-the-unknown) |
