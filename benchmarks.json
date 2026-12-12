@@ -5264,6 +5264,23 @@
    "paper": "https://arxiv.org/abs/2606.09450"
   },
   {
+   "name": "PerspectiveGap",
+   "domain": "general-agents",
+   "category": "Multi-agent collaboration",
+   "date": "2026-06-07",
+   "org": "University of Maryland; The Chinese University of Hong Kong; Stanford University",
+   "maker": "academia",
+   "description": "Models assign labeled information fragments to sub-agent roles and write orchestration prompts; strict pass needs zero omitted and zero leaked fragments.",
+   "size": "110 scenarios",
+   "access": "open",
+   "status": "released",
+   "agentic": false,
+   "paper": "https://arxiv.org/abs/2606.08878",
+   "site": "https://huggingface.co/spaces/sun1245/PerspectiveGap-Leaderboard",
+   "code": "https://github.com/WhymustIhaveaname/PerspectiveGap",
+   "data": "https://huggingface.co/datasets/sun1245/PerspectiveGap"
+  },
+  {
    "name": "ALEM",
    "domain": "general-agents",
    "category": "Multi-agent collaboration",

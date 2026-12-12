@@ -1,14 +1,14 @@
 # Awesome AI Benchmarks
 
-A map of **1,332 benchmarks** for LLMs, AI agents and physical AI, focused on what came out since 2025: the frontier benchmarks every model card cites, and the domain benchmarks that AI labs, startups and universities publish for law, finance, medicine, science, software and other real work.
+A map of **1,333 benchmarks** for LLMs, AI agents and physical AI, focused on what came out since 2025: the frontier benchmarks every model card cites, and the domain benchmarks that AI labs, startups and universities publish for law, finance, medicine, science, software and other real work.
 
 **[Browse them by domain and by model, search and filter them on the site →](https://frontiermining.ai/bench/)**
 
 > **Know a benchmark that's missing?** [Comment on this issue](https://github.com/FrontierMiningLab/awesome-ai-benchmarks/issues/1) with its name and a link; that's all we need. Spot a mistake? [Tell us in an issue](https://github.com/FrontierMiningLab/awesome-ai-benchmarks/issues/new/choose), or [fix it yourself](CONTRIBUTING.md) by editing one JSON file, right in the browser. See [Contribute](#contribute).
 
-- **1284** were first released in 2025 or 2026; the other 48 are featured older benchmarks still in wide use.
-- **970 open, 160 partial, 202 closed**; 5 are announced and not out yet.
-- **479** come from companies and startups, 267 from AI labs, 499 from universities, 69 from nonprofits and institutes and 18 from independent researchers and communities.
+- **1285** were first released in 2025 or 2026; the other 48 are featured older benchmarks still in wide use.
+- **971 open, 160 partial, 202 closed**; 5 are announced and not out yet.
+- **479** come from companies and startups, 267 from AI labs, 500 from universities, 69 from nonprofits and institutes and 18 from independent researchers and communities.
 
 🟢 **open**: anyone can get the tasks · 🟡 **partial**: a public sample or split, the scored set held back · 🔒 **closed**: tasks private, only results published · 📣 **announced**: not out yet · 🤖 **agent**: the model acts over several steps · ★ **featured**: widely cited (major indexes, frontier model cards)
 
@@ -38,7 +38,7 @@ Maintained by [Frontier Mining Lab](https://frontiermining.ai) with contribution
 | **[Web Browsing & Deep Research](domains/web.md)**<br><sub>Navigating websites, finding hard-to-locate facts and writing researched reports.</sub> | 70 | 53 · 11 · 6 | Deep research reports, Agentic search, Web navigation, Search and browser infrastructure, Wide entity search, Multimodal browsing, Shopping and consumer tasks |
 | **[Tool Use & MCP](domains/tool-use.md)**<br><sub>Calling functions, APIs and MCP servers correctly, and service conversations that run on tools.</sub> | 54 | 45 · 5 · 4 | Customer service, MCP servers, Function calling, Enterprise workflows and APIs, Voice and contact centers, Memory and long context, Tool selection and retrieval |
 | **[Long-horizon & AI R&D](domains/autonomy.md)**<br><sub>How long a task an agent finishes on its own, and machine-learning research and engineering.</sub> | 54 | 33 · 13 · 8 | Open-ended AI research, Agents improving agents, Paper replication, Running a business, Exploration and continual learning, Long autonomous tasks, ML engineering |
-| **[General Agents](domains/general-agents.md)**<br><sub>General assistants, suites spanning many environments, and agents working together.</sub> | 41 | 31 · 5 · 5 | General assistants, Personal and work assistants, Multi-agent collaboration, Indexes and suites, Clarifying user intent, Negotiation and social reasoning, Trace and failure analysis |
+| **[General Agents](domains/general-agents.md)**<br><sub>General assistants, suites spanning many environments, and agents working together.</sub> | 42 | 32 · 5 · 5 | General assistants, Personal and work assistants, Multi-agent collaboration, Indexes and suites, Clarifying user intent, Negotiation and social reasoning, Trace and failure analysis |
 | **[Games & Simulations](domains/games.md)**<br><sub>Games, business simulations and text worlds.</sub> | 30 | 22 · 2 · 6 | Video games, Board and card games, Building and management simulations, Minecraft, Puzzles, Text games |
 
 ### LLM capabilities
