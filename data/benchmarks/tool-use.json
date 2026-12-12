@@ -254,7 +254,8 @@
     "access": "open",
     "status": "released",
     "agentic": true,
-    "paper": "https://arxiv.org/abs/2601.00268"
+    "paper": "https://arxiv.org/abs/2601.00268",
+    "code": "https://github.com/Demon-JieHao/WildAGTEval"
   },
   {
     "name": "Toolathlon (The Tool Decathlon)",

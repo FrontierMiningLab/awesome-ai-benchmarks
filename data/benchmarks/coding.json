@@ -1123,7 +1123,8 @@
     "status": "released",
     "featured": true,
     "agentic": true,
-    "paper": "https://arxiv.org/abs/2512.12730"
+    "paper": "https://arxiv.org/abs/2512.12730",
+    "code": "https://github.com/multimodal-art-projection/NL2RepoBench"
   },
   {
     "name": "App-Bench",
