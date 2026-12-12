@@ -40,7 +40,9 @@
     "featured": false,
     "agentic": false,
     "paper": "https://arxiv.org/abs/2605.31572",
-    "site": "https://nureasoning.github.io/"
+    "site": "https://nureasoning.github.io/",
+    "code": "https://github.com/nureasoning/nureasoning-devkit",
+    "data": "https://huggingface.co/datasets/nureasoning/nuReasoning"
   },
   {
     "name": "Fail2Drive",

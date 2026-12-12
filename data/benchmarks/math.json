@@ -1174,7 +1174,7 @@
     "name": "MATH-500",
     "domain": "math",
     "category": "Competition final answers",
-    "date": "2023-05",
+    "date": "2023-05-31",
     "org": "OpenAI",
     "maker": "ai-lab",
     "description": "Representative 500-problem subset of the MATH test set used in most model cards; final-answer accuracy.",

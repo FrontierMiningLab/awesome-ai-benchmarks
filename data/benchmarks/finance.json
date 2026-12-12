@@ -13,7 +13,8 @@
     "featured": false,
     "agentic": true,
     "paper": "https://www.minimax.io/blog/finance-last-exam",
-    "site": "https://financelastexam.ai/"
+    "site": "https://financelastexam.ai/",
+    "code": "https://github.com/MiniMax-AI/Finance-Last-Exam"
   },
   {
     "name": "DAYJOB: Accounting",

@@ -12,7 +12,8 @@
     "status": "released",
     "featured": false,
     "agentic": false,
-    "paper": "https://arxiv.org/abs/2602.23184"
+    "paper": "https://arxiv.org/abs/2602.23184",
+    "code": "https://github.com/IBM/mt-rag-benchmark"
   },
   {
     "name": "KGHaluBench",
@@ -298,7 +299,8 @@
     "status": "released",
     "featured": false,
     "agentic": false,
-    "paper": "https://arxiv.org/abs/2501.03468"
+    "paper": "https://arxiv.org/abs/2501.03468",
+    "code": "https://github.com/IBM/mt-rag-benchmark"
   },
   {
     "name": "FACTS Grounding",

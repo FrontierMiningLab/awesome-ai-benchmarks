@@ -3,7 +3,7 @@
     "name": "GlobeBench",
     "domain": "world-models",
     "category": "Simulating agent actions",
-    "date": "2026-10",
+    "date": "2026-10-15",
     "org": "Patronus AI",
     "maker": "company",
     "description": "Given an agent trajectory and next action, the model predicts the resulting environment state; deterministic checks plus LLM judge score it.",
@@ -20,7 +20,7 @@
     "name": "AgentWorldBench",
     "domain": "world-models",
     "category": "Simulating agent actions",
-    "date": "2026-06",
+    "date": "2026-06-23",
     "org": "Alibaba Qwen",
     "maker": "ai-lab",
     "description": "Models predict environment observations for real agent trajectories from Toolathlon, Terminal-Bench and OSWorld; scored on five quality dimensions against ground truth.",
@@ -232,7 +232,8 @@
     "featured": false,
     "agentic": true,
     "paper": "https://arxiv.org/abs/2505.19017",
-    "site": "https://worldeval.github.io/"
+    "site": "https://worldeval.github.io/",
+    "code": "https://github.com/liyaxuanliyaxuan/Worldeval"
   },
   {
     "name": "DreamGen Bench",
@@ -311,7 +312,9 @@
     "featured": false,
     "agentic": false,
     "paper": "https://arxiv.org/abs/2503.06800",
-    "site": "https://videophy2.github.io/"
+    "site": "https://videophy2.github.io/",
+    "code": "https://github.com/Hritikbansal/videophy",
+    "data": "https://huggingface.co/datasets/videophysics/videophy2_test"
   },
   {
     "name": "WorldModelBench",
@@ -326,7 +329,9 @@
     "featured": false,
     "agentic": false,
     "paper": "https://arxiv.org/abs/2502.20694",
-    "site": "https://worldmodelbench-team.github.io/"
+    "site": "https://worldmodelbench-team.github.io/",
+    "code": "https://github.com/WorldModelBench-Team/WorldModelBench",
+    "data": "https://huggingface.co/datasets/Efficient-Large-Model/worldmodelbench"
   },
   {
     "name": "Physics-IQ",

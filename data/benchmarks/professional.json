@@ -66,7 +66,7 @@
     "name": "AA-PaperPusher",
     "domain": "professional",
     "category": "Workplace and office agents",
-    "date": "2026-12",
+    "date": "2026-12-08",
     "org": "Artificial Analysis",
     "maker": "company",
     "description": "Agents complete synthetic office tasks in web-based Office apps through a browser; graded by 204 deterministic checks.",
@@ -203,7 +203,8 @@
     "status": "released",
     "featured": true,
     "agentic": true,
-    "site": "https://cloud.google.com/blog/products/ai-machine-learning/introducing-physical-engineerings-last-exam-for-agents/"
+    "site": "https://cloud.google.com/blog/products/ai-machine-learning/introducing-physical-engineerings-last-exam-for-agents/",
+    "code": "https://github.com/google-research/ple"
   },
   {
     "name": "GDPx",
@@ -457,7 +458,7 @@
     "name": "G2 Agent Evaluations: Customer Experience",
     "domain": "professional",
     "category": "Customer service and shopping",
-    "date": "2026-08",
+    "date": "2026-08-20",
     "org": "G2",
     "maker": "company",
     "description": "Commercial support agents handle 50 scenarios each using 38 tools; graded on resolution and policy adherence.",
@@ -471,7 +472,7 @@
     "name": "GDP.pdf",
     "domain": "professional",
     "category": "Documents, spreadsheets and data",
-    "date": "2026-07",
+    "date": "2026-07-13",
     "org": "Surge AI",
     "maker": "company",
     "description": "Models complete expert-written professional tasks over long multimodal PDFs from ten domains, graded against rubrics of required facts and failure modes.",
@@ -497,7 +498,8 @@
     "status": "released",
     "featured": false,
     "agentic": true,
-    "site": "https://www.blackpearl.com/gtm-bench"
+    "site": "https://www.blackpearl.com/gtm-bench",
+    "code": "https://github.com/pearlengine/GTM.Bench"
   },
   {
     "name": "EnterpriseClawBench",
@@ -580,7 +582,7 @@
     "name": "SpreadsheetBench 2",
     "domain": "professional",
     "category": "Documents, spreadsheets and data",
-    "date": "2026-06",
+    "date": "2026-06-29",
     "org": "Renmin University of China",
     "maker": "academia",
     "description": "Agents complete end-to-end business spreadsheet workflows: financial modelling, templates, debugging and visualisation, scored by task accuracy.",
@@ -645,7 +647,7 @@
     "name": "DELEGATE52",
     "domain": "professional",
     "category": "Documents, spreadsheets and data",
-    "date": "2026-04",
+    "date": "2026-04-17",
     "org": "Microsoft",
     "maker": "ai-lab",
     "description": "LLMs repeatedly edit professional documents across 52 domains in round-trip relays; scored on whether content survives without introduced errors.",

@@ -88,7 +88,9 @@
     "featured": false,
     "agentic": true,
     "paper": "https://arxiv.org/abs/2610.25459",
-    "site": "https://robbyant-research.github.io/BiDex-100/"
+    "site": "https://robbyant-research.github.io/BiDex-100/",
+    "code": "https://github.com/robbyant-research/BiDex-100",
+    "data": "https://huggingface.co/datasets/Robbyant-Research/BiDex-100"
   },
   {
     "name": "Robo-bench",
@@ -234,7 +236,8 @@
     "featured": false,
     "agentic": true,
     "paper": "https://arxiv.org/abs/2603.04639",
-    "site": "https://robomme.github.io/"
+    "site": "https://robomme.github.io/",
+    "code": "https://github.com/RoboMME/robomme_benchmark"
   },
   {
     "name": "MolmoSpaces",
@@ -438,7 +441,9 @@
     "featured": false,
     "agentic": true,
     "paper": "https://arxiv.org/abs/2506.06677",
-    "site": "https://robocerebra.github.io/"
+    "site": "https://robocerebra.github.io/",
+    "code": "https://github.com/buaa-colalab/RoboCerebra",
+    "data": "https://huggingface.co/datasets/qiukingballball/RoboCerebraBench"
   },
   {
     "name": "AgiBot World Challenge",
@@ -468,7 +473,8 @@
     "featured": false,
     "agentic": true,
     "paper": "https://arxiv.org/abs/2503.24278",
-    "site": "https://auto-eval.github.io/"
+    "site": "https://auto-eval.github.io/",
+    "code": "https://github.com/zhouzypaul/auto_eval"
   },
   {
     "name": "RoboCasa",
